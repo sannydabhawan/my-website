@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.box{
+    background:white;
+    padding:30px;
+    width:300px;
+    border-radius:10px;
+    text-align:center;
+}
+input{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+}
+button{
+    width:100%;
+    padding:10px;
+    background:#667eea;
+    color:white;
+    border:none;
+}
+a{
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h2>Login</h2>
+
+<input type="text" id="username" placeholder="Username">
+<input type="password" id="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<br><br>
+<a href="signup.html">Go to Signup</a>
+
+</div>
+
+<script>
+function login(){
+    var u = document.getElementById("username").value;
+    var p = document.getElementById("password").value;
+
+    if(u === "Sunny" && p === "1234"){
+        alert("Welcome Sunny 🚀");
+    } else {
+        alert("Wrong Username or Password ❌");
+    }
+}
+</script>
+
+</body>
+</html>
